@@ -1,5 +1,3 @@
-[https://raw.githubusercontent.com/uphokaew/uphokaew/main/banner/Banner.png]
-
 # Hey, I'm Udomkiat Phokaew (B)
 
 CS student based in Bangkok who loves figuring out how software works under the hood. Coding started as a hobby and turned into what I genuinely enjoy doing every day.
