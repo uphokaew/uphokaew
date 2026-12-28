@@ -1,40 +1,40 @@
-![Header](./banner/Banner.png)
+[./banner/Banner.png]
 
+# Hey, I'm Udomkiat Phokaew (B)
 
-# 👋 Hello! I'm Mr. Udomkiat Phokaew (B)
+CS student based in Bangkok who loves figuring out how software works under the hood. Coding started as a hobby and turned into what I genuinely enjoy doing every day.
 
-Welcome to my GitHub profile! I am a student deeply interested in programming and technology. Programming is both my hobby and passion. I am always eager to learn and develop new skills.
+[GitHub](https://github.com/uphokaew) · [LinkedIn](https://www.linkedin.com/in/udomkiat-phokaew-78b62b167/) · [beok159@gmail.com](mailto:beok159@gmail.com)
 
-## 🛠️ Skills and Technologies
+---
 
-- **Languages:** JavaScript, TypeScript, Rust, C/C++, etc.
-- **Frameworks:** Next.js, Ntex
-- **Tools:** Git, Docker, Visual Studio Code
-- **Others:** Tailwind CSS, figma
+### A bit about me
 
-## 🌟 Notable Projects
+Right now I spend most of my time digging into low-level programming and computer architecture — mostly Rust and C/C++ — while still building web stuff when I feel like it. I like keeping things fast, clean, and understandable, and I'm always down to learn something new by actually building it.
 
-### Project 1: [libft](https://github.com/uphokaew/libft)
-and
-### Project 2: [ft_printf](https://github.com/uphokaew/ft_printf)
+### Projects
 
-Libft is a project from my studies at 42 Bangkok, focused on creating various libraries and utility functions.
+- **[omprs (`omprs-core`)](https://github.com/uphokaew)** — A Rust scripting framework for open.mp servers that pairs Bevy ECS with C FFI (`extern "C"`).
+- **[libft](https://github.com/uphokaew/libft)** — My take on common C standard library functions, built from scratch at 42 Bangkok.
+- **[ft_printf](https://github.com/uphokaew/ft_printf)** — A custom `printf` implementation in C, also from my time at 42 Bangkok.
 
-### Project Hobby etc.
+### Tech I use
 
-## 🧠 What I'm Learning
+| Category | Tools |
+| :--- | :--- |
+| **Languages** | Rust, C / C++, TypeScript, JavaScript |
+| **Frameworks & Libraries** | Next.js, Ntex, Bevy ECS, Tailwind CSS |
+| **Tools** | Git, Docker, VS Code, Linux, Figma |
 
-I am currently delving into low-level programming languages to gain a deeper understanding of computer operations and architecture.
+### Education
 
-## Education
+- **2024 – Present · Ramkhamhaeng University** — B.S. in Computer Science, focusing on software development and modern tech.
+- **2023 · 42 Bangkok** — Peer-to-peer, project-based learning (part of the École 42 network) where I got my hands dirty with C and problem-solving.
 
-- **2023**: Studied software development at **42 Bangkok**, a branch of **École 42**, focusing on peer-to-peer and project-based learning to build coding and problem-solving skills.
-- **2024**: Pursuing a Bachelor’s degree in Computer Science at **Ramkhamhaeng University**, specializing in software development and modern technologies.
+### Say hi
 
-## 📫 How to Reach Me
+If you want to chat about Rust, systems programming, or anything I'm building, feel free to reach out:
 
-- **Email:** beok159@gmail.com
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/udomkiat-phokaew-78b62b167/)
-- **GitHub:** [Your GitHub Profile](https://github.com/uphokaew)
-
-Thank you for visiting my profile!
+- Email: [beok159@gmail.com](mailto:beok159@gmail.com)
+- LinkedIn: [Udomkiat Phokaew](https://www.linkedin.com/in/udomkiat-phokaew-78b62b167/)
+- GitHub: [@uphokaew](https://github.com/uphokaew)
