@@ -12,7 +12,7 @@ Right now I spend most of my time digging into low-level programming and compute
 
 ### Projects
 
-- **[omprs (`omprs-core`)](https://github.com/uphokaew)** — A Rust scripting framework for open.mp servers that pairs Bevy ECS with C FFI (`extern "C"`).
+- **[omprs-ecs (`omprs-core`)](https://github.com/uphokaew/omprs-ecs)** — A Rust scripting framework for open.mp servers that pairs Bevy ECS with C FFI (`extern "C"`).
 - **[libft](https://github.com/uphokaew/libft)** — My take on common C standard library functions, built from scratch at 42 Bangkok.
 - **[ft_printf](https://github.com/uphokaew/ft_printf)** — A custom `printf` implementation in C, also from my time at 42 Bangkok.
 
